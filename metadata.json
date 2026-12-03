@@ -1,0 +1,6 @@
+{
+  "name": "ChurnGuard AI",
+  "description": "Smart Customer Churn Prediction & Retention Intelligence System powered by Python Scikit-learn and Gemini AI.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

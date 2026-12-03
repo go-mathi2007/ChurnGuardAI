@@ -1,0 +1,416 @@
+{
+  "datasetLoaded": true,
+  "modelTrained": true,
+  "datasetName": "IBM Telco Customer Churn (7,043 records)",
+  "trainedAt": "2026-12-03T11:04:42.854916+00:00",
+  "engine": "Python Scikit-learn (Flask ML Service)",
+  "datasetSummary": {
+    "totalRows": 7043,
+    "missingTotalChargesCoerced": 11,
+    "churnPositiveCount": 1869,
+    "churnNegativeCount": 5174,
+    "actualChurnRate": 26.54,
+    "trainRows": 5634,
+    "testRows": 1409,
+    "atRiskCount": 1757,
+    "mediumRiskCount": 1604,
+    "lowRiskCount": 3682,
+    "predictedChurnRate": 36.73,
+    "retainedCount": 5174,
+    "actualChurnedCount": 1869,
+    "monthlyRevenueAtRisk": 137412.1
+  },
+  "selectedModel": {
+    "key": "random_forest",
+    "name": "Random Forest Classifier",
+    "selectionReason": "Random Forest selected over Logistic Regression based on superior F1-Score (0.6257 vs 0.6136) and ROC-AUC (0.8412 vs 0.8415) on the held-out 20% stratified test split, balancing churn recall and precision rather than optimizing raw accuracy alone.",
+    "metrics": {
+      "name": "Random Forest Classifier",
+      "accuracy": 0.7622,
+      "precision": 0.5374,
+      "recall": 0.7487,
+      "f1Score": 0.6257,
+      "rocAuc": 0.8412,
+      "confusionMatrix": {
+        "tn": 794,
+        "fp": 241,
+        "fn": 94,
+        "tp": 280
+      }
+    }
+  },
+  "models": {
+    "logisticRegression": {
+      "name": "Logistic Regression (Baseline)",
+      "accuracy": 0.7381,
+      "precision": 0.5043,
+      "recall": 0.7834,
+      "f1Score": 0.6136,
+      "rocAuc": 0.8415,
+      "confusionMatrix": {
+        "tn": 747,
+        "fp": 288,
+        "fn": 81,
+        "tp": 293
+      }
+    },
+    "randomForest": {
+      "name": "Random Forest Classifier",
+      "accuracy": 0.7622,
+      "precision": 0.5374,
+      "recall": 0.7487,
+      "f1Score": 0.6257,
+      "rocAuc": 0.8412,
+      "confusionMatrix": {
+        "tn": 794,
+        "fp": 241,
+        "fn": 94,
+        "tp": 280
+      }
+    }
+  },
+  "globalFeatureImportance": [
+    {
+      "feature": "Contract",
+      "label": "Contract Type",
+      "importance": 20.58
+    },
+    {
+      "feature": "tenure",
+      "label": "Customer Tenure (Months)",
+      "importance": 13.28
+    },
+    {
+      "feature": "TotalCharges",
+      "label": "Total Charges ($)",
+      "importance": 9.44
+    },
+    {
+      "feature": "OnlineSecurity",
+      "label": "Online Security",
+      "importance": 7.72
+    },
+    {
+      "feature": "InternetService",
+      "label": "Internet Service",
+      "importance": 7.57
+    },
+    {
+      "feature": "TechSupport",
+      "label": "Tech Support",
+      "importance": 7.19
+    },
+    {
+      "feature": "MonthlyCharges",
+      "label": "Monthly Charges ($)",
+      "importance": 6.51
+    },
+    {
+      "feature": "PaymentMethod",
+      "label": "Payment Method",
+      "importance": 5.77
+    },
+    {
+      "feature": "OnlineBackup",
+      "label": "Online Backup",
+      "importance": 3.75
+    },
+    {
+      "feature": "StreamingMovies",
+      "label": "Streaming Movies",
+      "importance": 2.67
+    },
+    {
+      "feature": "DeviceProtection",
+      "label": "Device Protection",
+      "importance": 2.66
+    },
+    {
+      "feature": "StreamingTV",
+      "label": "Streaming TV",
+      "importance": 2.44
+    },
+    {
+      "feature": "PaperlessBilling",
+      "label": "Paperless Billing",
+      "importance": 2.17
+    },
+    {
+      "feature": "MultipleLines",
+      "label": "Multiple Lines",
+      "importance": 1.82
+    },
+    {
+      "feature": "gender",
+      "label": "Gender",
+      "importance": 1.74
+    },
+    {
+      "feature": "Partner",
+      "label": "Partner Status",
+      "importance": 1.56
+    },
+    {
+      "feature": "Dependents",
+      "label": "Dependents",
+      "importance": 1.54
+    },
+    {
+      "feature": "SeniorCitizen",
+      "label": "Senior Citizen",
+      "importance": 1.04
+    },
+    {
+      "feature": "PhoneService",
+      "label": "Phone Service",
+      "importance": 0.57
+    }
+  ],
+  "analytics": {
+    "byContract": [
+      {
+        "name": "Month-to-month",
+        "churned": 1655,
+        "retained": 2220,
+        "total": 3875,
+        "churnRate": 42.7,
+        "avgPredictedProb": 58.1
+      },
+      {
+        "name": "One year",
+        "churned": 166,
+        "retained": 1307,
+        "total": 1473,
+        "churnRate": 11.3,
+        "avgPredictedProb": 20.0
+      },
+      {
+        "name": "Two year",
+        "churned": 48,
+        "retained": 1647,
+        "total": 1695,
+        "churnRate": 2.8,
+        "avgPredictedProb": 7.0
+      }
+    ],
+    "byPaymentMethod": [
+      {
+        "name": "Electronic check",
+        "fullName": "Electronic check",
+        "churned": 1071,
+        "retained": 1294,
+        "total": 2365,
+        "churnRate": 45.3
+      },
+      {
+        "name": "Mailed check",
+        "fullName": "Mailed check",
+        "churned": 308,
+        "retained": 1304,
+        "total": 1612,
+        "churnRate": 19.1
+      },
+      {
+        "name": "Bank transfer (Auto)",
+        "fullName": "Bank transfer (automatic)",
+        "churned": 258,
+        "retained": 1286,
+        "total": 1544,
+        "churnRate": 16.7
+      },
+      {
+        "name": "Credit card (Auto)",
+        "fullName": "Credit card (automatic)",
+        "churned": 232,
+        "retained": 1290,
+        "total": 1522,
+        "churnRate": 15.2
+      }
+    ],
+    "byInternetService": [
+      {
+        "name": "DSL",
+        "churned": 459,
+        "retained": 1962,
+        "total": 2421,
+        "churnRate": 19.0
+      },
+      {
+        "name": "Fiber optic",
+        "churned": 1297,
+        "retained": 1799,
+        "total": 3096,
+        "churnRate": 41.9
+      },
+      {
+        "name": "No",
+        "churned": 113,
+        "retained": 1413,
+        "total": 1526,
+        "churnRate": 7.4
+      }
+    ],
+    "byTenure": [
+      {
+        "cohort": "0-6m",
+        "total": 1481,
+        "churned": 784,
+        "retained": 697,
+        "actualChurnRate": 52.9,
+        "predictedChurnRate": 65.4
+      },
+      {
+        "cohort": "7-12m",
+        "total": 705,
+        "churned": 253,
+        "retained": 452,
+        "actualChurnRate": 35.9,
+        "predictedChurnRate": 50.7
+      },
+      {
+        "cohort": "13-24m",
+        "total": 1024,
+        "churned": 294,
+        "retained": 730,
+        "actualChurnRate": 28.7,
+        "predictedChurnRate": 42.7
+      },
+      {
+        "cohort": "25-36m",
+        "total": 832,
+        "churned": 180,
+        "retained": 652,
+        "actualChurnRate": 21.6,
+        "predictedChurnRate": 34.5
+      },
+      {
+        "cohort": "37-48m",
+        "total": 762,
+        "churned": 145,
+        "retained": 617,
+        "actualChurnRate": 19.0,
+        "predictedChurnRate": 28.8
+      },
+      {
+        "cohort": "49-60m",
+        "total": 832,
+        "churned": 120,
+        "retained": 712,
+        "actualChurnRate": 14.4,
+        "predictedChurnRate": 24.6
+      },
+      {
+        "cohort": "61-72m",
+        "total": 1407,
+        "churned": 93,
+        "retained": 1314,
+        "actualChurnRate": 6.6,
+        "predictedChurnRate": 13.5
+      }
+    ],
+    "byMonthlyCharges": [
+      {
+        "bracket": "$18-$35",
+        "total": 1735,
+        "churned": 189,
+        "retained": 1546,
+        "churnRate": 10.9,
+        "avgCharges": 22.03
+      },
+      {
+        "bracket": "$35-$55",
+        "total": 897,
+        "churned": 251,
+        "retained": 646,
+        "churnRate": 28.0,
+        "avgCharges": 47.36
+      },
+      {
+        "bracket": "$55-$75",
+        "total": 1291,
+        "churned": 348,
+        "retained": 943,
+        "churnRate": 27.0,
+        "avgCharges": 66.42
+      },
+      {
+        "bracket": "$75-$95",
+        "total": 1825,
+        "churned": 663,
+        "retained": 1162,
+        "churnRate": 36.3,
+        "avgCharges": 85.0
+      },
+      {
+        "bracket": "$95+",
+        "total": 1295,
+        "churned": 418,
+        "retained": 877,
+        "churnRate": 32.3,
+        "avgCharges": 103.9
+      }
+    ],
+    "riskDistribution": [
+      {
+        "tier": "High Risk",
+        "count": 1757,
+        "percentage": 24.9,
+        "monthlyRevenueAtRisk": 137412.1
+      },
+      {
+        "tier": "Medium Risk",
+        "count": 1604,
+        "percentage": 22.8,
+        "monthlyRevenueAtRisk": 111496.8
+      },
+      {
+        "tier": "Low Risk",
+        "count": 3682,
+        "percentage": 52.3,
+        "monthlyRevenueAtRisk": 207207.7
+      }
+    ]
+  },
+  "segments": [
+    {
+      "id": "mtm_fiber_early",
+      "name": "Month-to-Month Fiber Optic (Early Tenure <= 12m)",
+      "description": "High-bill fiber subscribers on flexible contracts within their first year without security/support add-ons.",
+      "customerCount": 916,
+      "avgMonthlyCharge": 82.08,
+      "avgChurnProb": 82.5,
+      "monthlyRevenueAtRisk": 75183.15,
+      "annualRevenueAtRisk": 902197.8
+    },
+    {
+      "id": "echeck_no_support",
+      "name": "Electronic Check Without Tech Support",
+      "description": "Subscribers paying via manual electronic check who lack proactive technical support coverage.",
+      "customerCount": 1129,
+      "avgMonthlyCharge": 78.96,
+      "avgChurnProb": 80.8,
+      "monthlyRevenueAtRisk": 89151.1,
+      "annualRevenueAtRisk": 1069813.2
+    },
+    {
+      "id": "senior_high_charge",
+      "name": "Senior Citizens With High Monthly Charges (>= $70)",
+      "description": "Older subscribers experiencing bill shock above $70/month with elevated predicted churn risk.",
+      "customerCount": 647,
+      "avgMonthlyCharge": 89.56,
+      "avgChurnProb": 70.6,
+      "monthlyRevenueAtRisk": 57943.35,
+      "annualRevenueAtRisk": 695320.2
+    },
+    {
+      "id": "all_high_risk",
+      "name": "All Model-Predicted High-Risk Customers (>= 65% Prob)",
+      "description": "Complete cohort flagged in the top risk tier by the active Scikit-learn classifier.",
+      "customerCount": 1757,
+      "avgMonthlyCharge": 78.21,
+      "avgChurnProb": 78.9,
+      "monthlyRevenueAtRisk": 137412.1,
+      "annualRevenueAtRisk": 1648945.2
+    }
+  ]
+}
